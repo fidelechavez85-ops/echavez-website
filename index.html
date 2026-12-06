@@ -1,4 +1,4 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -16,69 +16,110 @@
         <p>Build Strength. Stay Strong. Become Better.</p>
     </header>
 
-    <!-- <nav>
-        <a href="#clubs">Clubs</a>
-        <a href="#schedule">Schedule</a>
-        <a href="#signup">Sign Up</a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#programs">Programs</a>
+        <a href="#membership">Membership</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact Us</a>
         <a href="https://developer.mozilla.org/" target="_blank">CSS Help</a>
-    </nav> -->
+    </nav>
 
     <main>
-        <section id="hero">
-            <h2>HUSTLE GYM</h2>
-            <p>This gym is opening their doors soon.</p>
-            <p class="note">Membership is discounted for all students.</p>
 
-            <div class="headline">
-                <h3>Code Guild</h3>
-                <p>Weekly coding sessions and hackatons.</p>
-                <p>Meets every Tuesday, 4:00 PM.</p>
-            </div>
-
-            <div class="headline">
-                <h3>Robotics Circle</h3>
-                <p>Build a program as a team.</p>
-                <p>Meets every Wednesday, 3:00 PM.</p>
-            </div>
-
-            <div class="call-to-action button">
-                <h3>Design Lab</h3>
-                <p>Posters, layouts, and user interface design.</p>
-                <p>Meets every Friday, 1:00PM.</p>
-            </div>
-
-
+        <section id="home">
+            <h2>Welcome to Hustle Gym</h2>
+            <p>Affordable memberships, modern equipment, personal training, and beginner-friendly workout programs, all in one place.</p>
+            <p class="note">Hustle Gym is opening its doors soon.</p>
         </section>
 
-        <section id ="About">
-            <h2>Schedule</h2>
-            <p>All events happen at the covered court.</p>
+        <section id="about">
+            <h2>About Us</h2>
+            <div class="card">
+                <h3>Our Background</h3>
+                <p>Hustle Gym is a newly established fitness center that promotes physical fitness and a healthy lifestyle for everyone.</p>
+            </div>
+            <div class="card">
+                <h3>Our Mission</h3>
+                <p>To make fitness accessible, affordable, and enjoyable for people of all ages and levels.</p>
+            </div>
+            <div class="card">
+                <h3>Our Vision</h3>
+                <p>To become the community's most trusted place to build strength and become better every day.</p>
+            </div>
+        </section>
+
+        <section id="programs">
+            <h2>Programs</h2>
+
+            <div class="card featured">
+                <h3>Beginner Basics</h3>
+                <p>Basic workouts and guidance for newcomers to exercise.</p>
+                <p>Open to all members.</p>
+            </div>
+
+            <div class="card">
+                <h3>Weight Loss Program</h3>
+                <p>Cardio and strength routines to help you lose weight and improve overall health.</p>
+                <p>Guided by our trainers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Personal Training</h3>
+                <p>One-on-one coaching for athletes, fitness enthusiasts, and rehabilitation clients.</p>
+                <p>By appointment.</p>
+            </div>
+
+            <div class="card">
+                <h3>Senior and Family Fitness</h3>
+                <p>Low-impact workouts for mobility, strength, and balance, plus family-friendly sessions.</p>
+                <p>Flexible schedules available.</p>
+            </div>
+        </section>
+
+        <section id="membership">
+            <h2>Membership</h2>
+            <p>Choose the plan that fits you. Students get a discount.</p>
             <ul>
-                <li>8:00 AM - Opening program</li>
-                <li>9:00 AM - Club booths open</li>
-                <li>11:00 AM - Robotics demo</li>
-                <li>1:00 PM - Design showcase</li>
-                <li>3:00 PM - Closing and raffle</li>
+                <li>Monthly Plan - PHP 1,500 per month</li>
+                <li>Student Plan - PHP 1,000 per month</li>
+                <li>Quarterly Plan - PHP 3,000 for 3 months</li>
+                <li>Corporate Plan - Contact us for rates</li>
             </ul>
         </section>
 
-        <section id = "Highlights/Ket Features">
-            <h2>Sign Up</h2>
-            <form>
-                <label for="fullname">Full name</label>
-                <input type="text" id="fullname" name="fullname">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
-                <input type="submit" value="Join">
-            </form>
-
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <p>Photos of our gym and facilities are coming soon.</p>
         </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <div class="card">
+                <h3>Location and Hours</h3>
+                <p>Address: Your gym address here</p>
+                <p>Open daily: Your operating hours here</p>
+            </div>
+
+            <form action="https://formspree.io/f/mbgyjjqq" method="POST">
+                <label for="fullname">Full name</label>
+                <input type="text" id="fullname" name="fullname" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <input type="submit" value="Send Inquiry">
+            </form>
+        </section>
+
     </main>
 
     <footer>
-        <p>Campus Club Fair 2026. Made by Fidel</p>
-        
-
+        <p>The Hustle Gym 2026. Made by Fidel</p>
     </footer>
 
 </body>
